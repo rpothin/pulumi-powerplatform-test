@@ -33,6 +33,10 @@ This includes the four AVM-aligned component resources under the
 [pulumi-powerplatform#73](https://github.com/rpothin/pulumi-powerplatform/pull/73)
 (v0.4.0/v0.4.1).
 
+## Feedback
+
+Use [Discussions](https://github.com/rpothin/pulumi-powerplatform-test/discussions) for questions and ideas, and [Issues](https://github.com/rpothin/pulumi-powerplatform-test/issues) for actionable problems with these tests. For the SDK itself, see the [pulumi-powerplatform contribution guide](https://github.com/rpothin/pulumi-powerplatform/blob/main/CONTRIBUTING.md). To report a security vulnerability privately, follow the [security policy](SECURITY.md).
+
 ## Running tests
 
 ### Via GitHub Actions
